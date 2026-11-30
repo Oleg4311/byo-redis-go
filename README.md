@@ -118,7 +118,7 @@ scripts/compat.sh              # нужны redis-tools (redis-cli, redis-benchm
 
 ## Лицензия
 
-MIT · Сделано с помощью Claude
+MIT
 
 ## English
 
